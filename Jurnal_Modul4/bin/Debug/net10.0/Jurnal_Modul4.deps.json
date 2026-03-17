@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Jurnal_Modul4/1.0.0": {
+        "runtime": {
+          "Jurnal_Modul4.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Jurnal_Modul4/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
