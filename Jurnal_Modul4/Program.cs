@@ -12,5 +12,12 @@ class Program
             KodeBuah.Buah buah = (KodeBuah.Buah)i;
             Console.WriteLine($"{buah} : {kb.getKodeBuah(buah)}");
         }
+
+        Console.WriteLine("");
+        Console.WriteLine("=== Posisi Karakter Game ===");
+        PosisiKarakterGame game = new PosisiKarakterGame();
+
+        game.RequestStateChange(PosisiKarakterGame.Tombol.TombolW);
+        game.RequestStateChange(PosisiKarakterGame.Tombol.TombolX);
     }
 }

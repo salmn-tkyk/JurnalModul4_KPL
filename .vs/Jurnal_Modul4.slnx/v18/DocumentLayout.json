@@ -9,6 +9,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{A694C75C-5819-0936-8D21-0461672E273A}|Jurnal_Modul4\\Jurnal_Modul4.csproj|c:\\users\\asus\\onedrive\\documents\\tugas_kuliah_salman\\coding semerster 4\\konstruksi perangkat lunak\\praktikum\\praktikum minggu 4\\jurnal_modul4\\jurnal_modul4\\jurnal_modul4\\kodebuah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A694C75C-5819-0936-8D21-0461672E273A}|Jurnal_Modul4\\Jurnal_Modul4.csproj|solutionrelative:jurnal_modul4\\kodebuah.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A694C75C-5819-0936-8D21-0461672E273A}|Jurnal_Modul4\\Jurnal_Modul4.csproj|c:\\users\\asus\\onedrive\\documents\\tugas_kuliah_salman\\coding semerster 4\\konstruksi perangkat lunak\\praktikum\\praktikum minggu 4\\jurnal_modul4\\jurnal_modul4\\jurnal_modul4\\posisikaraktergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A694C75C-5819-0936-8D21-0461672E273A}|Jurnal_Modul4\\Jurnal_Modul4.csproj|solutionrelative:jurnal_modul4\\posisikaraktergame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,11 +22,24 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PosisiKarakterGame.cs",
+              "DocumentMoniker": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Coding Semerster 4\\KONSTRUKSI PERANGKAT LUNAK\\Praktikum\\Praktikum Minggu 4\\Jurnal_Modul4\\Jurnal_Modul4\\Jurnal_Modul4\\PosisiKarakterGame.cs",
+              "RelativeDocumentMoniker": "Jurnal_Modul4\\PosisiKarakterGame.cs",
+              "ToolTip": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Coding Semerster 4\\KONSTRUKSI PERANGKAT LUNAK\\Praktikum\\Praktikum Minggu 4\\Jurnal_Modul4\\Jurnal_Modul4\\Jurnal_Modul4\\PosisiKarakterGame.cs",
+              "RelativeToolTip": "Jurnal_Modul4\\PosisiKarakterGame.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-18T02:02:50.886Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -45,7 +62,7 @@
               "RelativeDocumentMoniker": "Jurnal_Modul4\\Program.cs",
               "ToolTip": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Coding Semerster 4\\KONSTRUKSI PERANGKAT LUNAK\\Praktikum\\Praktikum Minggu 4\\Jurnal_Modul4\\Jurnal_Modul4\\Jurnal_Modul4\\Program.cs",
               "RelativeToolTip": "Jurnal_Modul4\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-17T21:35:03.471Z",
               "EditorCaption": ""
